@@ -1,45 +1,93 @@
-## Hi, I'm Suraj 👋
+<div align="center">
 
-I build AI agents, and the systems that test them before they reach users. Founder of **[InseLabs](https://www.inselabs.com)**, an AI product studio.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:1e1b4b,100:312e81&height=150&section=header&text=Suraj%20Nayak&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=AI%20Agents%20%E2%80%A2%20LLM%20Evaluation%20%E2%80%A2%20Red-Teaming&descSize=16&descAlignY=66&descColor=c7d2fe" width="100%" alt="Suraj Nayak" />
 
-B.Tech CSE, 3rd year at KIIT, Bhubaneswar.
+<a href="https://github.com/surajxnayak">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=680&height=40&lines=I+build+AI+agents+and+the+systems+that+test+them;Evals+%E2%80%A2+multi-turn+simulation+%E2%80%A2+red-teaming;Multi-agent+systems+on+Google+ADK+%2B+MCP;Founder+%40+InseLabs+%E2%80%A2+B.Tech+CSE+%40+KIIT" alt="Typing intro" />
+</a>
 
-### LLM evaluation
+<p>
+  <a href="https://www.inselabs.com"><img src="https://img.shields.io/badge/InseLabs-inselabs.com-4f46e5?style=flat-square&logo=googlechrome&logoColor=white" alt="InseLabs" /></a>
+  <a href="https://www.linkedin.com/in/suraj-nayak-47913b315/"><img src="https://img.shields.io/badge/LinkedIn-Suraj%20Nayak-0077b5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:suraj@inselabs.com"><img src="https://img.shields.io/badge/Email-suraj%40inselabs.com-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-**AI agent evaluation platform**: tests AI agents before release and monitors them in production
-- Runs evals with Promptfoo and 9 scoring methods (tiered weighting, human-review queue for scores that need a person)
-- Simulates multi-turn conversations between persona agents and the target agent, scored turn by turn, with cascade-failure detection
-- Red-teams agents with 19 attack plugins (prompt injection, PII leaks, RBAC bypass, jailbreaks) plus domain-specific ones
-- Ingests production traces over OpenTelemetry or from Langfuse, broken down by cost, latency and agent
-- Next.js, Prisma, Postgres-backed job queue
+</div>
 
-**Indic healthcare LLM benchmark**: decides which model answers which clinical request in production
-- 9 clinical task categories (triage, symptom extraction, medication explanation, refusal, escalation) in 6 Indian languages
-- Extends [KARMA-OpenMedEvalKit](https://github.com/eka-care/KARMA-OpenMedEvalKit)
+---
 
-### AI agents
+### Profile
 
-**Multi-agent travel assistant**: plans, books and cancels flights, hotels and cabs through conversation
-- Root agent routes to specialist agents (search, booking, cancellation) on Google ADK; tools served over MCP
-- FastAPI with streamed responses (SSE); remembers user preferences across trips
+<table>
+  <tr>
+    <td width="72%" valign="top">
+      <p>
+        I build AI agents and the systems that prove they work before they reach users:
+        evaluation pipelines, multi-turn simulation, adversarial red-teaming and production tracing.
+        Founder of <a href="https://www.inselabs.com"><b>InseLabs</b></a>, an AI product studio.
+      </p>
+      <ul>
+        <li><b>Evaluation</b>: Promptfoo pipelines, 9 scoring methods, LLM-as-judge with human review, Indic-language clinical benchmarks</li>
+        <li><b>Agents</b>: multi-agent routing on Google ADK, tools over MCP, streamed responses, memory across sessions</li>
+        <li><b>Safety</b>: red-teaming for prompt injection, PII leaks, RBAC bypass and jailbreaks</li>
+        <li><b>Observability</b>: OpenTelemetry and Langfuse trace ingestion, broken down by cost, latency and agent</li>
+      </ul>
+    </td>
+    <td width="28%" align="center" valign="middle">
+      <img src="https://github.com/surajxnayak.png?size=280" width="140" height="140" alt="Suraj Nayak" />
+      <br />
+      <sub><b>Suraj Nayak</b></sub>
+      <br />
+      <sub>B.Tech CSE, KIIT University</sub>
+    </td>
+  </tr>
+</table>
 
-**TrueHuman** (InseLabs): finds deepfakes and unauthorised use of a person's face across the web
-- InsightFace 512-d embeddings in pgvector; cosine matching against candidates from 9 sources crawled concurrently with asyncio
-- Rates risk by context (deepfake, scam ad, explicit), drafts the takedown notice and tracks removal
-- FastAPI, Next.js, Docker Compose; LLM falls back from Anthropic to Ollama to templates
+---
 
-**Software factory**: a Claude Code plugin that turns GitHub issues into reviewed pull requests
-- Each PR comes with a spec, a test that fails before and passes after, check results and independent reviews
-- Agents do the judgement work; deterministic scripts and GitHub hold state. Covered by a 47-step end-to-end test
+### Tech
 
-### Full-stack
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google ADK" />
+  <img src="https://img.shields.io/badge/MCP-111827?style=flat-square&logo=anthropic&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/Promptfoo-ef4444?style=flat-square" alt="Promptfoo" />
+  <img src="https://img.shields.io/badge/Langfuse-0a0a0a?style=flat-square" alt="Langfuse" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+  <img src="https://img.shields.io/badge/PostgreSQL_%2B_pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL + pgvector" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+</p>
 
-- **[SkyMetrics](https://github.com/surajxnayak/SkyMetrics)**: real-time airfare price index for Indian flights (Smart India Hackathon 2026). Robots.txt-gated scraping, IQR outlier cleaning, Laspeyres/Paasche/Fisher indices. FastAPI, React, Docker
-- **Restaurant POS**: multi-tenant QR ordering and GST billing. Live kitchen updates over SSE through Postgres `LISTEN/NOTIFY` (no Redis); tenant isolation tested in every query. Hono, Drizzle, React
-- **Bilingual website (English/Odia)** for 6 colleges: own Node static-site build that fails on broken links, missing alt text, invalid JSON-LD or a missing translation
+---
 
-<sub>Most of these repositories are private. Happy to walk through the code.</sub>
+### AI Systems
 
-### Contact
+| Project | What it does | Engineering highlights | Stack |
+| :--- | :--- | :--- | :--- |
+| **AI agent evaluation platform** | Tests AI agents before release and monitors them in production | Eval runs with 9 scoring methods and tiered weighting · persona-driven multi-turn simulation with cascade-failure detection · red-teaming with 19 attack plugins · OTLP + Langfuse trace ingestion · Postgres-backed job queue | Next.js, Prisma, Promptfoo, Langfuse |
+| **Indic healthcare LLM benchmark** | Decides which model handles which clinical request in production | 9 clinical task categories (triage, symptom extraction, refusal, escalation…) across 6 Indian languages · extends [KARMA-OpenMedEvalKit](https://github.com/eka-care/KARMA-OpenMedEvalKit) | Python |
+| **Multi-agent travel assistant** | Plans, books and cancels flights, hotels and cabs through conversation | Root agent routes to specialist search, booking and cancellation agents · tools served over MCP · streamed responses over SSE · remembers preferences across trips | Google ADK, FastAPI, MCP |
+| **TrueHuman** · InseLabs | Finds deepfakes and unauthorised use of a person's face across the web | InsightFace 512-d embeddings in pgvector · 9 sources crawled concurrently with asyncio · context-weighted risk · drafts and tracks takedown notices · LLM fallback chain (Anthropic → Ollama → templates) | FastAPI, Next.js, pgvector, Docker |
+| **Software factory** | Claude Code plugin that turns GitHub issues into reviewed pull requests | Every PR carries a spec, a fail-then-pass test, check results and independent reviews · deterministic scripts own state · 47-step end-to-end test | Claude Code, Python, GitHub |
 
-suraj@inselabs.com · [LinkedIn](https://www.linkedin.com/in/suraj-nayak-47913b315/)
+### Full-Stack
+
+| Project | What it does | Engineering highlights | Stack |
+| :--- | :--- | :--- | :--- |
+| **[SkyMetrics](https://github.com/surajxnayak/SkyMetrics)** <br><img src="https://img.shields.io/badge/Public-238636?style=flat-square" alt="Public" /> | Real-time airfare price index for Indian domestic flights · Smart India Hackathon 2026 | Robots.txt-gated scraping · IQR outlier cleaning · Laspeyres, Paasche and Fisher indices weighted by DGCA traffic | FastAPI, React, Postgres, Docker |
+| **Restaurant POS** | Multi-tenant QR ordering, kitchen display and GST billing | Shared live table cart · SSE fan-out through Postgres `LISTEN/NOTIFY` (no Redis) · tenant isolation tested in every query · UPI QR billing | Hono, Drizzle, React |
+| **Bilingual website** | English and Odia site for 6 colleges | Custom Node static-site build that fails on broken links, missing alt text, invalid JSON-LD or a missing translation · full hreflang and schema.org | Node, esbuild, sharp |
+
+<sub>Unless marked Public, these repositories are private (company, client or pre-launch work). Happy to walk through the code.</sub>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:1e1b4b,100:0b1120&height=90&section=footer" width="100%" alt="" />
+
+</div>
