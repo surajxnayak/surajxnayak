@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:1e1b4b,100:312e81&height=150&section=header&text=Suraj%20Nayak&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=AI%20Agents%20%E2%80%A2%20LLM%20Evaluation%20%E2%80%A2%20Red-Teaming&descSize=16&descAlignY=66&descColor=c7d2fe" width="100%" alt="Suraj Nayak" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:1e1b4b,100:312e81&height=150&section=header&text=Suraj%20Nayak&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Agentic%20AI%20%E2%80%A2%20Product%20Design%20%E2%80%A2%20Full-Stack&descSize=16&descAlignY=66&descColor=c7d2fe" width="100%" alt="Suraj Nayak" />
 
 <a href="https://github.com/surajxnayak">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=680&height=40&lines=I+build+AI+agents+and+the+systems+that+test+them;Evals+%E2%80%A2+multi-turn+simulation+%E2%80%A2+red-teaming;Multi-agent+systems+on+Google+ADK+%2B+MCP;Founder+%40+InseLabs+%E2%80%A2+B.Tech+CSE+%40+KIIT" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=680&height=40&lines=I+design+and+build+AI+products+end+to+end;Agentic+AI+%E2%80%A2+multi-agent+systems+on+Google+ADK+%2B+MCP;Full-stack+%E2%80%A2+MERN+%E2%80%A2+Next.js+%E2%80%A2+FastAPI;Founder+%40+InseLabs+%E2%80%A2+B.Tech+CSE+%40+KIIT" alt="Typing intro" />
 </a>
 
 <p>
@@ -22,15 +22,15 @@
   <tr>
     <td width="72%" valign="top">
       <p>
-        I build AI agents and the systems that prove they work before they reach users:
-        evaluation pipelines, multi-turn simulation, adversarial red-teaming and production tracing.
+        I design and build AI products end to end: the agents, the product around them,
+        and the full stack underneath.
         Founder of <a href="https://www.inselabs.com"><b>InseLabs</b></a>, an AI product studio.
       </p>
       <ul>
-        <li><b>Evaluation</b>: Promptfoo pipelines, 9 scoring methods, LLM-as-judge with human review, Indic-language clinical benchmarks</li>
-        <li><b>Agents</b>: multi-agent routing on Google ADK, tools over MCP, streamed responses, memory across sessions</li>
-        <li><b>Safety</b>: red-teaming for prompt injection, PII leaks, RBAC bypass and jailbreaks</li>
-        <li><b>Observability</b>: OpenTelemetry and Langfuse trace ingestion, broken down by cost, latency and agent</li>
+        <li><b>Agentic AI</b>: multi-agent routing on Google ADK, tools over MCP, streamed responses, memory across sessions</li>
+        <li><b>Product design</b>: from problem to shipped product, covering user flows, interfaces and the decisions in between</li>
+        <li><b>Full-stack</b>: MERN, Next.js, FastAPI and Postgres, from schema to deployment with Docker</li>
+        <li><b>Languages</b>: Python, TypeScript/JavaScript, Java, C</li>
       </ul>
     </td>
     <td width="28%" align="center" valign="middle">
@@ -50,29 +50,33 @@
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google ADK" />
   <img src="https://img.shields.io/badge/MCP-111827?style=flat-square&logo=anthropic&logoColor=white" alt="MCP" />
-  <img src="https://img.shields.io/badge/Promptfoo-ef4444?style=flat-square" alt="Promptfoo" />
-  <img src="https://img.shields.io/badge/Langfuse-0a0a0a?style=flat-square" alt="Langfuse" />
   <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
-  <img src="https://img.shields.io/badge/PostgreSQL_%2B_pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL + pgvector" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
 ---
 
-### AI Systems
+### Agentic AI & AI Products
 
 | Project | What it does | Engineering highlights | Stack |
 | :--- | :--- | :--- | :--- |
-| **AI agent evaluation platform** | Tests AI agents before release and monitors them in production | Eval runs with 9 scoring methods and tiered weighting · persona-driven multi-turn simulation with cascade-failure detection · red-teaming with 19 attack plugins · OTLP + Langfuse trace ingestion · Postgres-backed job queue | Next.js, Prisma, Promptfoo, Langfuse |
-| **Indic healthcare LLM benchmark** | Decides which model handles which clinical request in production | 9 clinical task categories (triage, symptom extraction, refusal, escalation…) across 6 Indian languages · extends [KARMA-OpenMedEvalKit](https://github.com/eka-care/KARMA-OpenMedEvalKit) | Python |
 | **Multi-agent travel assistant** | Plans, books and cancels flights, hotels and cabs through conversation | Root agent routes to specialist search, booking and cancellation agents · tools served over MCP · streamed responses over SSE · remembers preferences across trips | Google ADK, FastAPI, MCP |
 | **TrueHuman** · InseLabs | Finds deepfakes and unauthorised use of a person's face across the web | InsightFace 512-d embeddings in pgvector · 9 sources crawled concurrently with asyncio · context-weighted risk · drafts and tracks takedown notices · LLM fallback chain (Anthropic → Ollama → templates) | FastAPI, Next.js, pgvector, Docker |
 | **Software factory** | Claude Code plugin that turns GitHub issues into reviewed pull requests | Every PR carries a spec, a fail-then-pass test, check results and independent reviews · deterministic scripts own state · 47-step end-to-end test | Claude Code, Python, GitHub |
+| **AI agent evaluation platform** | Tests AI agents before release and monitors them in production | Eval runs with 9 scoring methods and tiered weighting · persona-driven multi-turn simulation with cascade-failure detection · red-teaming with 19 attack plugins · OTLP + Langfuse trace ingestion · Postgres-backed job queue | Next.js, Prisma, Promptfoo, Langfuse |
+| **Indic healthcare LLM benchmark** | Decides which model handles which clinical request in production | 9 clinical task categories (triage, symptom extraction, refusal, escalation…) across 6 Indian languages · extends [KARMA-OpenMedEvalKit](https://github.com/eka-care/KARMA-OpenMedEvalKit) | Python |
 
 ### Full-Stack
 
