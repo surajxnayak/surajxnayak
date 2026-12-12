@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:1e1b4b,100:312e81&height=150&section=header&text=Suraj%20Nayak&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Agentic%20AI%20%E2%80%A2%20Product%20Design%20%E2%80%A2%20Full-Stack&descSize=16&descAlignY=66&descColor=c7d2fe" width="100%" alt="Suraj Nayak" />
 
 <a href="https://github.com/surajxnayak">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=680&height=40&lines=I+design+and+build+AI+products+end+to+end;Agentic+AI+%E2%80%A2+multi-agent+systems+on+Google+ADK+%2B+MCP;Full-stack+%E2%80%A2+MERN+%E2%80%A2+Next.js+%E2%80%A2+FastAPI;Founder+%40+InseLabs+%E2%80%A2+B.Tech+CSE+%40+KIIT" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=680&height=40&lines=I+design+and+build+AI+products+end+to+end;Agentic+AI+%E2%80%A2+multi-agent+systems+on+Google+ADK+%2B+MCP;Full-stack+%E2%80%A2+MERN+%E2%80%A2+Next.js+%E2%80%A2+FastAPI;Contributor+to+OpenTelemetry+GenAI+%28CNCF%29;Founder+%40+InseLabs+%E2%80%A2+B.Tech+CSE+%40+KIIT" alt="Typing intro" />
 </a>
 
 <p>
@@ -42,6 +42,19 @@
     </td>
   </tr>
 </table>
+
+---
+
+### Open Source
+
+Merged into [OpenTelemetry Python GenAI](https://github.com/open-telemetry/opentelemetry-python-genai) (CNCF), the OpenTelemetry instrumentation for LLM SDKs such as OpenAI and Anthropic.
+
+| Pull request | What it fixed | Status |
+| :--- | :--- | :--- |
+| **[#1220](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1220)** · Anthropic | The SDK caches `with_raw_response` / `with_streaming_response` per client, so those calls kept being traced after `uninstrument()`, and kept going to the old `TracerProvider` after re-instrumenting. Wrappers are now looked up at call time. Regression tests cover sync and async, beta and streamed calls. Fixes [#892](https://github.com/open-telemetry/opentelemetry-python-genai/issues/892). | <img src="https://img.shields.io/badge/Merged-8250df?style=flat-square&logo=github&logoColor=white" alt="Merged" /> |
+| **[#1219](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1219)** · OpenAI | Chat sampling parameters (`temperature`, `top_p`, penalties) were recorded as ints when passed as whole numbers. The GenAI semantic conventions type them as doubles, so they are now converted. | <img src="https://img.shields.io/badge/Merged-8250df?style=flat-square&logo=github&logoColor=white" alt="Merged" /> |
+
+<sub>[All my merged pull requests to other projects](https://github.com/search?q=is%3Apr+author%3Asurajxnayak+is%3Amerged+-user%3Asurajxnayak&type=pullrequests)</sub>
 
 ---
 
