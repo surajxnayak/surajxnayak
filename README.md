@@ -18,30 +18,14 @@
 
 ### Profile
 
-<table>
-  <tr>
-    <td width="72%" valign="top">
-      <p>
-        I design and build AI products end to end: the agents, the product around them,
-        and the full stack underneath.
-        Founder of <a href="https://www.inselabs.com"><b>InseLabs</b></a>, an AI product studio.
-      </p>
-      <ul>
-        <li><b>Agentic AI</b>: multi-agent routing on Google ADK, tools over MCP, streamed responses, memory across sessions</li>
-        <li><b>Product design</b>: from problem to shipped product, covering user flows, interfaces and the decisions in between</li>
-        <li><b>Full-stack</b>: MERN, Next.js, FastAPI and Postgres, from schema to deployment with Docker</li>
-        <li><b>Languages</b>: Python, TypeScript/JavaScript, Java, C</li>
-      </ul>
-    </td>
-    <td width="28%" align="center" valign="middle">
-      <img src="https://github.com/surajxnayak.png?size=280" width="140" height="140" alt="Suraj Nayak" />
-      <br />
-      <sub><b>Suraj Nayak</b></sub>
-      <br />
-      <sub>B.Tech CSE, KIIT University</sub>
-    </td>
-  </tr>
-</table>
+I design and build AI products end to end: the agents, the product around them, and the full stack underneath.
+Founder of [**InseLabs**](https://www.inselabs.com), an AI product studio.
+
+- **Agentic AI**: multi-agent routing on Google ADK, tools over MCP, streamed responses, memory across sessions
+- **Product design**: from problem to shipped product, covering user flows, interfaces and the decisions in between
+- **Full-stack**: MERN, Next.js, FastAPI and Postgres, from schema to deployment with Docker
+- **Languages**: Python, TypeScript/JavaScript, Java, C
+- **Education**: B.Tech CSE, KIIT University
 
 ---
 
@@ -54,6 +38,7 @@ Merged into:
 
 | Pull request | What it fixed | Status |
 | :--- | :--- | :--- |
+| **[#1329](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1329)** · OpenTelemetry, OpenAI | Embeddings calls made through `with_raw_response` recorded no response model, input tokens or dimension count. They are now read from the buffered response body, without calling the SDK's `parse()`. Regression tests cover sync and async, float and base64. Fixes [#1262](https://github.com/open-telemetry/opentelemetry-python-genai/issues/1262). | <img src="https://img.shields.io/badge/Merged-8250df?style=flat-square&logo=github&logoColor=white" alt="Merged" /> |
 | **[#437](https://github.com/AOSSIE-Org/OpenVerifiableLLM/pull/437)** · OpenVerifiableLLM | The evaluation's weight distance between two models counted the tied embedding twice, because it is stored as both `transformer.wte.weight` and `lm_head.weight`. For a fork that changes only the embedding, the reported distance was 32% too high. Each parameter now counts once, with a regression test. | <img src="https://img.shields.io/badge/Merged-8250df?style=flat-square&logo=github&logoColor=white" alt="Merged" /> |
 | **[#1231](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1231)** · OpenTelemetry, OpenAI | Follow-up to #1220, at a maintainer's request. After re-instrumenting with a new `TracerProvider`, calls through the SDK's cached `with_raw_response` / `with_streaming_response` accessors still sent spans to the old one. Wrappers are now looked up at call time. Regression tests cover chat, completions, embeddings and Responses, sync and async, plain and streamed. | <img src="https://img.shields.io/badge/Merged-8250df?style=flat-square&logo=github&logoColor=white" alt="Merged" /> |
 | **[#1220](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1220)** · OpenTelemetry, Anthropic | The SDK caches `with_raw_response` / `with_streaming_response` per client, so those calls kept being traced after `uninstrument()`, and kept going to the old `TracerProvider` after re-instrumenting. Wrappers are now looked up at call time. Regression tests cover sync and async, beta and streamed calls. Fixes [#892](https://github.com/open-telemetry/opentelemetry-python-genai/issues/892). | <img src="https://img.shields.io/badge/Merged-8250df?style=flat-square&logo=github&logoColor=white" alt="Merged" /> |
