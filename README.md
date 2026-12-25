@@ -85,6 +85,7 @@ Merged into:
 
 | Project | What it does | Engineering highlights | Stack |
 | :--- | :--- | :--- | :--- |
+| **[Retake](https://github.com/surajxnayak/retake)** <br><img src="https://img.shields.io/badge/Public-238636?style=flat-square" alt="Public" /> | Teleprompter that records you in the browser: read a timed script, redo any part, save one video · [Try it](https://surajxnayak.github.io/retake/) | Captions timed to the voice without speech recognition · takes with the same settings joined without re-encoding · uploads blocked by a Content Security Policy · tested in real Chrome with a pretend camera | JavaScript, HTML, CSS, Mediabunny |
 | **[SkyMetrics](https://github.com/surajxnayak/SkyMetrics)** <br><img src="https://img.shields.io/badge/Public-238636?style=flat-square" alt="Public" /> | Real-time airfare price index for Indian domestic flights · Smart India Hackathon 2026 | Robots.txt-gated scraping · IQR outlier cleaning · Laspeyres, Paasche and Fisher indices weighted by DGCA traffic | FastAPI, React, Postgres, Docker |
 | **Restaurant POS** | Multi-tenant QR ordering, kitchen display and GST billing | Shared live table cart · SSE fan-out through Postgres `LISTEN/NOTIFY` (no Redis) · tenant isolation tested in every query · UPI QR billing | Hono, Drizzle, React |
 | **Bilingual website** | English and Odia site for 6 colleges | Custom Node static-site build that fails on broken links, missing alt text, invalid JSON-LD or a missing translation · full hreflang and schema.org | Node, esbuild, sharp |
